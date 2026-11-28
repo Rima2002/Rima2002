@@ -53,6 +53,41 @@ Through my projects, I've become interested in understanding not only how well m
 
 ---
 
+## ✨ Project Spotlight
+
+<div align="center">
+
+### 🏥 Healthcare Tourism Management System
+
+<a href="https://github.com/Rima2002/SaglikTurizmiYonetimSistemi">
+  <img
+    src="https://raw.githubusercontent.com/Rima2002/SaglikTurizmiYonetimSistemi/main/anaSayfa.PNG"
+    width="75%"
+    alt="Healthcare Management System dashboard"
+  />
+</a>
+
+<p>
+A PHP and MySQL application for managing patient records,
+medical services, financial transactions, and feedback.
+</p>
+
+<a href="https://youtu.be/qHOyQQmfemw">
+  <img
+    src="https://img.shields.io/badge/Watch_Project_Demo-FF0033?style=for-the-badge&logo=youtube&logoColor=white"
+    alt="Watch Demo"
+  />
+</a>
+
+<a href="https://github.com/Rima2002/SaglikTurizmiYonetimSistemi">
+  <img
+    src="https://img.shields.io/badge/View_Source_Code-0B4F82?style=for-the-badge&logo=github&logoColor=white"
+    alt="Source Code"
+  />
+</a>
+
+</div>
+
 ## 📈 My GitHub Activity
 
 <div align="center">
