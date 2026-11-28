@@ -45,14 +45,21 @@ Through my projects, I've become interested in understanding not only how well a
 **Areas of Interest:** Biomedical AI · Model Evaluation · NLP · Interpretable ML
 
 
-### 🏆 Highlights
 
-- Türkiye Scholarships (YTB) recipient
-- Third place, 2025 Southeast Europe Women in AI Hackathon
-- Led international Team SHEvolution in developing PsyPal, an AI mental-health companion prototype
+---
 
-### 🎯 Current Focus
+## 🏆 Highlights
 
-I'm strengthening my foundation in machine learning and exploring how reliable, interpretable models can contribute to biomedical research.
+🎓 **Türkiye Scholarships (YTB) Recipient**
+Fully funded Turkish government scholarship, awarded in 2021.
 
-I'm particularly interested in opportunities to learn from research teams working at the intersection of AI and medicine.
+🥉 **3rd Place — Southeast Europe Women in AI Hackathon (2025)**
+Led Team SHEvolution in developing PsyPal, an AI-powered mental-health companion prototype.
+
+---
+
+## 🎯 Research Interests
+
+I'm interested in machine learning for biomedical research, particularly model generalization, interpretability, and potential applications in cancer research.
+
+I hope to contribute to research that makes AI models more reliable across different datasets and real-world conditions.
