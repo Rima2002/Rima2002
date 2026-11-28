@@ -5,6 +5,13 @@
 
 ### 🎓 Computer Engineering | Machine Learning | AI for Healthcare
 
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;duration=3200&amp;pause=1100&amp;color=36BDF7&amp;center=true&amp;vCenter=true&amp;width=570&amp;height=48&amp;lines=Exploring+Biomedical+Machine+Learning;Building+and+Evaluating+ML+Models;Interested+in+NLP+%26+Explainable+AI"
+    alt="Animated introduction"
+  />
+</p>
+
 <img src="https://img.shields.io/badge/Machine_Learning-0B4F82?style=for-the-badge" alt="Machine Learning"/>
 <img src="https://img.shields.io/badge/Biomedical_AI-087E8B?style=for-the-badge" alt="Biomedical AI"/>
 <img src="https://img.shields.io/badge/NLP-2563EB?style=for-the-badge" alt="NLP"/>
