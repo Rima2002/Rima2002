@@ -16,7 +16,6 @@
 <img src="https://img.shields.io/badge/NLP-2563EB?style=for-the-badge" alt="NLP"/>
 
 <br>
-<br>
 
 *Exploring reliable and interpretable machine learning for biomedical research.*
 
