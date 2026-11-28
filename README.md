@@ -43,10 +43,19 @@ Developed a PHP/MySQL application for patient records, treatment scheduling, fin
 
 ### 🛠️ Technical Skills
 
-- **Programming:** Python, Java, PHP, SQL
-- **Machine Learning:** Scikit-learn, XGBoost, LightGBM, CatBoost, SHAP
-- **Development:** Git, GitHub, Gradio, MySQL
-- **Interests:** Biomedical AI, model evaluation, NLP, interpretable machine learning
+
+### 🛠️ Languages & Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Machine Learning:** Scikit-learn · XGBoost · LightGBM · CatBoost · SHAP
+
+**Areas of Interest:** Biomedical AI · Model Evaluation · NLP · Interpretable ML
+
 
 ### 🏆 Highlights
 
