@@ -53,6 +53,20 @@ Through my projects, I've become interested in understanding not only how well m
 
 ---
 
+## 📈 My GitHub Activity
+
+<div align="center">
+
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=Rima2002&theme=github-compact&hide_border=true"
+  alt="Rima's GitHub Activity Graph"
+  width="100%"
+/>
+
+</div>
+
+---
+
 ## 🛠️ Languages & Tools
 
 <div align="center">
