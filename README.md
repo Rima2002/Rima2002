@@ -119,8 +119,6 @@ I'm particularly interested in:
 
 My long-term goal is to contribute to research that makes AI systems more reliable and useful in healthcare.
 
----
-
 <div align="center">
 
 ---
