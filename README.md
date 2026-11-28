@@ -58,7 +58,7 @@ Through my projects, I've become interested in understanding not only how well m
 <div align="center">
 
 <img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=Rima2002&theme=github-compact&hide_border=true"
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Rima2002&amp;theme=github-compact&amp;hide_border=true"
   alt="Rima's GitHub Activity Graph"
   width="100%"
 />
