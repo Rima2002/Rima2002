@@ -23,26 +23,14 @@ My main interests are machine learning, model evaluation, and the application of
 
 Through my projects, I've become interested in understanding not only how well a model performs, but also how reliably its results generalize beyond the data used to develop it.
 
-### 🔬 Featured Projects
+## 🔬 Featured Projects
 
-**[Ames Housing Price Prediction](https://github.com/Rima2002/ames-house-price-prediction)**
-
-Benchmarked 11 regression models using cross-validation, explored feature importance using SHAP, and developed a Gradio prediction interface.
-
-**[Turkish Nested Chunking](https://github.com/Rima2002/NLP_chunking)**
-
-Trained three Conditional Random Field models for Turkish phrase and clause tagging, examining evaluation results and the limitations of template-generated data.
-
-**[NetProbe](https://github.com/Rima2002/netprobe)**
-
-Implemented reliable UDP file transfer using Stop-and-Wait ARQ, retransmissions, and SHA-256 integrity verification.
-
-**[Healthcare Management System](https://github.com/Rima2002/SaglikTurizmiYonetimSistemi)**
-
-Developed a PHP/MySQL application for patient records, treatment scheduling, finances, and feedback management.
-
-### 🛠️ Technical Skills
-
+| Project | Description |
+|---|---|
+| 🏠 [Ames Housing ML](https://github.com/Rima2002/ames-house-price-prediction) | Compared 11 regression models with cross-validation and SHAP |
+| 🧠 [Turkish NLP](https://github.com/Rima2002/NLP_chunking) | Trained 3 CRF models for phrase and clause tagging |
+| 🌐 [NetProbe](https://github.com/Rima2002/netprobe) | Built reliable UDP file transfer using Stop-and-Wait ARQ |
+| 🏥 [Healthcare CRM](https://github.com/Rima2002/SaglikTurizmiYonetimSistemi) | Developed a PHP/MySQL patient management application |
 
 ### 🛠️ Languages & Tools
 
