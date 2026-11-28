@@ -123,6 +123,30 @@ My long-term goal is to contribute to research that makes AI systems more reliab
 
 <div align="center">
 
+---
+
+## 🐍 My Contributions
+
+<div align="center">
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Rima2002/Rima2002/output/github-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Rima2002/Rima2002/output/github-snake.svg"
+  />
+  <img
+    alt="GitHub contribution snake animation"
+    src="https://raw.githubusercontent.com/Rima2002/Rima2002/output/github-snake.svg"
+    width="100%"
+  />
+</picture>
+
+</div>
+
 ### 📫 Let's Connect
 
 I'm interested in research opportunities, technical collaboration, and learning from people working at the intersection of AI and healthcare.
