@@ -1,4 +1,19 @@
+
+<div align="center">
+
 # Hi, I'm Rima Farah Eleuch 👋
+
+### Computer Engineering | Machine Learning | AI for Healthcare
+
+<img src="https://img.shields.io/badge/Machine_Learning-0B4F82?style=for-the-badge" alt="Machine Learning"/>
+<img src="https://img.shields.io/badge/Biomedical_AI-087E8B?style=for-the-badge" alt="Biomedical AI"/>
+<img src="https://img.shields.io/badge/NLP-2563EB?style=for-the-badge" alt="NLP"/>
+
+*Exploring reliable and interpretable machine learning for biomedical research.*
+
+</div>
+
+---
 
 **Computer Engineering Student | Machine Learning & NLP | AI for Healthcare**
 
