@@ -3,61 +3,117 @@
 
 # Hi, I'm Rima Farah Eleuch 👋
 
-### Computer Engineering | Machine Learning | AI for Healthcare
+### 🎓 Computer Engineering | Machine Learning | AI for Healthcare
 
 <img src="https://img.shields.io/badge/Machine_Learning-0B4F82?style=for-the-badge" alt="Machine Learning"/>
 <img src="https://img.shields.io/badge/Biomedical_AI-087E8B?style=for-the-badge" alt="Biomedical AI"/>
 <img src="https://img.shields.io/badge/NLP-2563EB?style=for-the-badge" alt="NLP"/>
 
+<br>
+
 *Exploring reliable and interpretable machine learning for biomedical research.*
+
+<br>
+
+<a href="mailto:rimafarah.elleuch@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-0B4F82?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://github.com/Rima2002?tab=repositories">
+  <img src="https://img.shields.io/badge/GitHub-My_Projects-087E8B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
 </div>
 
 ---
 
-I'm a Computer Engineering student at Bursa Technical University, Türkiye, and a Türkiye Scholarships (YTB) recipient.
+## 👩‍💻 About Me
 
-My main interests are machine learning, model evaluation, and the application of AI to healthcare, particularly cancer research.
+I'm a **Computer Engineering student at Bursa Technical University, Türkiye**, and a **Türkiye Scholarships (YTB) recipient**.
 
-Through my projects, I've become interested in understanding not only how well a model performs, but also how reliably its results generalize beyond the data used to develop it.
+My interests lie at the intersection of **machine learning, model evaluation, and healthcare applications**, particularly cancer research.
 
-## 🔬 Featured Projects
-
-| Project | Description |
-|---|---|
-| 🏠 [Ames Housing ML](https://github.com/Rima2002/ames-house-price-prediction) | Compared 11 regression models with cross-validation and SHAP |
-| 🧠 [Turkish NLP](https://github.com/Rima2002/NLP_chunking) | Trained 3 CRF models for phrase and clause tagging |
-| 🌐 [NetProbe](https://github.com/Rima2002/netprobe) | Built reliable UDP file transfer using Stop-and-Wait ARQ |
-| 🏥 [Healthcare CRM](https://github.com/Rima2002/SaglikTurizmiYonetimSistemi) | Developed a PHP/MySQL patient management application |
-
-### 🛠️ Languages & Tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**Machine Learning:** Scikit-learn · XGBoost · LightGBM · CatBoost · SHAP
-
-**Areas of Interest:** Biomedical AI · Model Evaluation · NLP · Interpretable ML
-
-
+Through my projects, I've become interested in understanding not only how well machine learning models perform, but also how reliably their results generalize beyond the data used to develop them.
 
 ---
 
-## 🏆 Highlights
+## 🔬 Featured Projects
 
-🎓 **Türkiye Scholarships (YTB) Recipient**
-Fully funded Turkish government scholarship, awarded in 2021.
+| Project | Description | Technologies |
+|:---|:---|:---|
+| 🏠 **[Ames Housing ML](https://github.com/Rima2002/ames-house-price-prediction)** | Benchmarked 11 regression models using cross-validation and explored predictions with SHAP. | Python, Scikit-learn, XGBoost, SHAP |
+| 🧠 **[Turkish NLP](https://github.com/Rima2002/NLP_chunking)** | Trained three CRF models for Turkish phrase and clause tagging. | Python, CRF, NLP |
+| 🌐 **[NetProbe](https://github.com/Rima2002/netprobe)** | Implemented reliable UDP file transfer using Stop-and-Wait ARQ and SHA-256 verification. | Python, UDP, SHA-256 |
+| 🏥 **[Healthcare CRM](https://github.com/Rima2002/SaglikTurizmiYonetimSistemi)** | Developed a patient management application covering records, appointments, finances, and feedback. | PHP, MySQL |
 
-🥉 **3rd Place — Southeast Europe Women in AI Hackathon (2025)**
-Led Team SHEvolution in developing PsyPal, an AI-powered mental-health companion prototype.
+---
+
+## 🛠️ Languages & Tools
+
+<div align="center">
+
+### Programming & Development
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge" alt="Java"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+
+### Machine Learning & Data Science
+
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/XGBoost-0B4F82?style=flat-square" alt="XGBoost"/>
+<img src="https://img.shields.io/badge/LightGBM-087E8B?style=flat-square" alt="LightGBM"/>
+<img src="https://img.shields.io/badge/CatBoost-2563EB?style=flat-square" alt="CatBoost"/>
+<img src="https://img.shields.io/badge/SHAP-374151?style=flat-square" alt="SHAP"/>
+<img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white" alt="Gradio"/>
+
+</div>
+
+---
+
+## 🏆 Achievements & Highlights
+
+### 🎓 Türkiye Scholarships (YTB)
+
+Recipient of a fully funded Turkish government scholarship, awarded in **2021**.
+
+### 🥉 Southeast Europe Women in AI Hackathon — 2025
+
+**Third Place | Team SHEvolution**
+
+Led an international team in developing **PsyPal**, an AI-powered mental-health companion prototype, within 24 hours.
+
+The project involved building an AI chatbot using Microsoft Azure and coordinating technical problem-solving under time constraints.
 
 ---
 
 ## 🎯 Research Interests
 
-I'm interested in machine learning for biomedical research, particularly model generalization, interpretability, and potential applications in cancer research.
+I'm particularly interested in:
 
-I hope to contribute to research that makes AI models more reliable across different datasets and real-world conditions.
+- 🧬 **Biomedical Machine Learning** — Exploring AI applications in medicine and cancer research.
+- 📊 **Model Generalization** — Understanding how models perform beyond their original datasets.
+- 🔍 **Explainable AI** — Investigating the factors influencing machine learning predictions.
+- 🧠 **Natural Language Processing** — Developing and evaluating models for language-related tasks.
+
+My long-term goal is to contribute to research that makes AI systems more reliable and useful in healthcare.
+
+---
+
+<div align="center">
+
+### 📫 Let's Connect
+
+I'm interested in research opportunities, technical collaboration, and learning from people working at the intersection of AI and healthcare.
+
+<a href="mailto:rimafarah.elleuch@gmail.com">
+  <img src="https://img.shields.io/badge/Email-rimafarah.elleuch%40gmail.com-0B4F82?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br><br>
+
+*Thanks for visiting my profile! 💙*
+
+</div>
+
