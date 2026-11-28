@@ -129,21 +129,11 @@ My long-term goal is to contribute to research that makes AI systems more reliab
 
 <div align="center">
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Rima2002/Rima2002/output/github-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Rima2002/Rima2002/output/github-snake.svg"
-  />
-  <img
-    alt="GitHub contribution snake animation"
-    src="https://raw.githubusercontent.com/Rima2002/Rima2002/output/github-snake.svg"
-    width="100%"
-  />
-</picture>
+<img
+  src="https://raw.githubusercontent.com/Rima2002/Rima2002/output/github-snake.svg?v=2"
+  alt="Rima's animated GitHub contribution snake"
+  width="100%"
+/>
 
 </div>
 
