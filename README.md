@@ -46,7 +46,7 @@ Through my projects, I've become interested in understanding not only how well m
 
 | Project | Description | Technologies |
 |:---|:---|:---|
-| 🏠 **[Ames Housing ML](https://github.com/Rima2002/ames-house-price-prediction)** | Benchmarked 11 regression models using cross-validation and explored predictions with SHAP. | Python, Scikit-learn, XGBoost, SHAP |
+| 🏠 **[Ames Housing ML](https://github.com/Rima2002/ames-house-price-prediction)** | Benchmarked 13 regression models using cross-validation and explored predictions with SHAP. | Python, Scikit-learn, XGBoost, SHAP |
 | 🧠 **[Turkish NLP](https://github.com/Rima2002/NLP_chunking)** | Trained three CRF models for Turkish phrase and clause tagging. | Python, CRF, NLP |
 | 🌐 **[NetProbe](https://github.com/Rima2002/netprobe)** | Implemented reliable UDP file transfer using Stop-and-Wait ARQ and SHA-256 verification. | Python, UDP, SHA-256 |
 | 🏥 **[Healthcare CRM](https://github.com/Rima2002/SaglikTurizmiYonetimSistemi)** | Developed a patient management application covering records, appointments, finances, and feedback. | PHP, MySQL |
