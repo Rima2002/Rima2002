@@ -15,8 +15,6 @@
 
 ---
 
-**Computer Engineering Student | Machine Learning & NLP | AI for Healthcare**
-
 I'm a Computer Engineering student at Bursa Technical University, Türkiye, and a Türkiye Scholarships (YTB) recipient.
 
 My main interests are machine learning, model evaluation, and the application of AI to healthcare, particularly cancer research.
